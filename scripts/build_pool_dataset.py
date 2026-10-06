@@ -350,6 +350,35 @@ def finals_dataset_rows(matches: list[FinalsMatch], filmed_keys: set[str],
     return out_rows
 
 
+def merge_finals_rows(output: Path, new_rows: list[list[str]],
+                      matches: list[FinalsMatch]) -> list[list[str]]:
+    """Fusionne les nouvelles lignes avec le CSV de finales existant.
+
+    Les matchs étant ajoutés un lancement à la fois, on conserve les lignes
+    déjà présentes ; une section re-générée remplace l'ancienne. Le résultat
+    est trié dans l'ordre des matchs de la base.
+    """
+    section_idx = OUTPUT_HEADER.index("section")
+    by_section: dict[str, list[str]] = {}
+    if output.exists() and output.stat().st_size > 0:
+        with output.open("r", encoding="utf-8", newline="") as fh:
+            reader = csv.reader(fh)
+            header = next(reader, [])
+            if header == OUTPUT_HEADER:
+                for row in reader:
+                    if len(row) > section_idx and row[section_idx].strip():
+                        by_section[row[section_idx].strip()] = row
+            else:
+                print(f"[!] En-tête inattendu dans {output} : contenu existant "
+                      "ignoré (fichier réécrit).", file=sys.stderr)
+    for row in new_rows:
+        by_section[row[section_idx]] = row
+
+    order = {f"final_{m.key}": i for i, m in enumerate(matches)}
+    return sorted(by_section.values(),
+                  key=lambda r: order.get(r[section_idx].strip(), len(order)))
+
+
 def summarize(pools: list[list[dict]], rounds: list[str] = POOL_ROUNDS) -> None:
     """Affiche un récapitulatif des pools détectées."""
     print(f"{len(pools)} pool(s) détectée(s) :")
@@ -649,12 +678,14 @@ def main(argv: list[str] | None = None) -> int:
         output = args.output or Path("data/input") / \
             f"{args.competition}_{args.year}_{args.sex}_finals.csv"
         output.parent.mkdir(parents=True, exist_ok=True)
+        merged = merge_finals_rows(output, out_rows, matches)
         with output.open("w", encoding="utf-8", newline="") as fh:
             writer = csv.writer(fh)
             writer.writerow(OUTPUT_HEADER)
-            writer.writerows(out_rows)
-        print(f"[ok] {len(out_rows)} match(s) de finales filmés écrits -> {output}")
-        print(f"     {' '.join(r[14] for r in out_rows)}")
+            writer.writerows(merged)
+        print(f"[ok] {len(out_rows)} match(s) de finales filmés écrits -> {output} "
+              f"({len(merged)} au total)")
+        print(f"     {' '.join(r[14] for r in merged)}")
 
         # Lignes lives : une par match ayant une URL (inline ou --url global).
         matches_info: list[tuple[str, str, tuple[int, int]]] = []

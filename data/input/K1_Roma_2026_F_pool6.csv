@@ -1,0 +1,7 @@
+competition,category,round,match_order,athlete_red,athlete_blue,kata_red,kata_blue,style_red,style_blue,flag_result_red,flag_result_blue,winner,decision_type,section,competition_type
+K1_Roma,Female Kata,Pool_1,1,Turemen_Damla_Su,Mousa_Habiba,Gojushiho_Sho,Gojushiho_Dai,Shotokan,Shotokan,4,3,Turemen_Damla_Su,flag,pool_6_pool_1,K1
+K1_Roma,Female Kata,Pool_1,2,Bleul_Jasmin,Mishima_Kiri,Suparinpei,Papuren,Shotokan,ShitoRyu,0,7,Mishima_Kiri,flag,pool_6_pool_1,K1
+K1_Roma,Female Kata,Pool_2,1,Mousa_Habiba,Bleul_Jasmin,Unsu,Gojushiho_Dai,Shotokan,Shotokan,5,2,Mousa_Habiba,flag,pool_6_pool_2,K1
+K1_Roma,Female Kata,Pool_2,2,Turemen_Damla_Su,Mishima_Kiri,Unsu,Nipaipo,Shotokan,ShitoRyu,0,7,Mishima_Kiri,flag,pool_6_pool_2,K1
+K1_Roma,Female Kata,Pool_3,1,Turemen_Damla_Su,Bleul_Jasmin,Gojushiho_Dai,Unsu,Shotokan,Shotokan,6,1,Turemen_Damla_Su,flag,pool_6_pool_3,K1
+K1_Roma,Female Kata,Pool_3,2,Mousa_Habiba,Mishima_Kiri,Gojushiho_Sho,Chibana_No_Kushanku,Shotokan,ShitoRyu,0,7,Mishima_Kiri,flag,pool_6_pool_3,K1

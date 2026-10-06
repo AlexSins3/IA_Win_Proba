@@ -1,0 +1,7 @@
+competition,category,round,match_order,athlete_red,athlete_blue,kata_red,kata_blue,style_red,style_blue,flag_result_red,flag_result_blue,winner,decision_type,section,competition_type
+K1_Roma,Female Kata,Pool_1,1,Nakaji_Hisami,Ederar_Miriam,Tomari_Bassai,Anan_Dai,ShitoRyu,ShitoRyu,7,0,Nakaji_Hisami,flag,pool_5_pool_1,K1
+K1_Roma,Female Kata,Pool_1,2,Wong_Sze_Man,Caridade_Maisa,Papuren,Papuren,ShitoRyu,ShitoRyu,5,2,Wong_Sze_Man,flag,pool_5_pool_1,K1
+K1_Roma,Female Kata,Pool_2,1,Ederar_Miriam,Wong_Sze_Man,Papuren,Chibana_No_Kushanku,ShitoRyu,ShitoRyu,1,6,Wong_Sze_Man,flag,pool_5_pool_2,K1
+K1_Roma,Female Kata,Pool_2,2,Nakaji_Hisami,Caridade_Maisa,Suparinpei,Anan_Dai,ShitoRyu,ShitoRyu,7,0,Nakaji_Hisami,flag,pool_5_pool_2,K1
+K1_Roma,Female Kata,Pool_3,1,Nakaji_Hisami,Wong_Sze_Man,Papuren,Suparinpei,ShitoRyu,ShitoRyu,4,3,Nakaji_Hisami,flag,pool_5_pool_3,K1
+K1_Roma,Female Kata,Pool_3,2,Ederar_Miriam,Caridade_Maisa,Suparinpei,Chatanyara_Kushanku,ShitoRyu,ShitoRyu,3,4,Caridade_Maisa,flag,pool_5_pool_3,K1

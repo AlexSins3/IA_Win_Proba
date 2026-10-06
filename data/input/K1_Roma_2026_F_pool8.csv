@@ -1,0 +1,7 @@
+competition,category,round,match_order,athlete_red,athlete_blue,kata_red,kata_blue,style_red,style_blue,flag_result_red,flag_result_blue,winner,decision_type,section,competition_type
+K1_Roma,Female Kata,Pool_1,1,Fernandes_Natacha,Laos_Loo_Claudia,Papuren,Chibana_No_Kushanku,ShitoRyu,ShitoRyu,7,0,Fernandes_Natacha,flag,pool_8_pool_1,K1
+K1_Roma,Female Kata,Pool_1,2,Casale_Carola,Lau_Mo_Sheung_Grace,Kururunfa,Suparinpei,ShitoRyu,ShitoRyu,0,7,Lau_Mo_Sheung_Grace,flag,pool_8_pool_1,K1
+K1_Roma,Female Kata,Pool_2,1,Laos_Loo_Claudia,Casale_Carola,Chatanyara_Kushanku,Suparinpei,ShitoRyu,ShitoRyu,0,7,Casale_Carola,flag,pool_8_pool_2,K1
+K1_Roma,Female Kata,Pool_2,2,Fernandes_Natacha,Lau_Mo_Sheung_Grace,Nipaipo,Tomari_Bassai,ShitoRyu,ShitoRyu,1,6,Lau_Mo_Sheung_Grace,flag,pool_8_pool_2,K1
+K1_Roma,Female Kata,Pool_3,1,Laos_Loo_Claudia,Lau_Mo_Sheung_Grace,Suparinpei,Unshu,ShitoRyu,ShitoRyu,0,7,Lau_Mo_Sheung_Grace,flag,pool_8_pool_3,K1
+K1_Roma,Female Kata,Pool_3,2,Fernandes_Natacha,Casale_Carola,Suparinpei,Papuren,ShitoRyu,ShitoRyu,3,4,Casale_Carola,flag,pool_8_pool_3,K1

@@ -5,10 +5,10 @@ Guide pratique : où changer les infos (lien vidéo, timecodes, pool) et quelles
 Deux circuits sont pris en charge à partir de `Type_Compet` dans
 `data/input/Database_K1_SA.csv` :
 
-| Type | Tours de pool | Phases finales |
-|---|---|---|
-| `SA` | `T1`, `T2`, `T3`, `PW1` | `PW2`, `PW3`, `Final`, `Bronze`, `RP1`…`RP4` |
-| `K1` | `Pool_1`, `Pool_2`, `Pool_3` | `R1`, `R2`, `Bronze`, `Final` |
+| Type   | Tours de pool                      | Phases finales                                            |
+| ------ | ---------------------------------- | --------------------------------------------------------- |
+| `SA` | `T1`, `T2`, `T3`, `PW1`    | `PW2`, `PW3`, `Final`, `Bronze`, `RP1`…`RP4` |
+| `K1` | `Pool_1`, `Pool_2`, `Pool_3` | `R1`, `R2`, `Bronze`, `Final`                     |
 
 Les nouveaux clips sont séparés sous `data/clips/SA/` et `data/clips/K1/`.
 L'ancienne arborescence directement sous `data/clips/` reste lisible pendant la
@@ -102,25 +102,25 @@ pour SA.
 
 ### 1.2 — Options du script
 
-| Option | Rôle |
-|---|---|
-| `--competition` | ex. `SA_ACoruna` (obligatoire) |
-| `--type-compet` | `SA` ou `K1` ; facultatif si déductible de la base ou du nom |
-| `--year` | ex. `2026` (obligatoire) |
-| `--sex` | `F` (Female Kata) ou `M` (Male Kata) |
-| `--pool N` | numéro de la pool (ordre d'apparition dans la base) |
-| `--finals` | générer les phases finales au lieu d'une pool (voir 1.4) |
-| `--list` | affiche les pools détectées sans rien écrire |
-| `--start-athlete` | 1er athlète compté en T1 (saute les matchs non filmés au début) |
-| `--end-athlete` | dernier athlète compté (arrête la génération après) |
-| `--url` | lien YouTube de la pool (déclenche l'ajout au lives) |
-| `--t1` / `--t2` / `--t3` / `--pw1` | timecodes d'un tour, format `DEBUT-FIN` (ex. `15:28-1:00:45`) |
-| `--round "TOUR=DEBUT-FIN"` | timecode générique répétable, notamment pour `Pool_1/2/3` en K1 |
-| `--match "clé=DEBUT-FIN"` | (avec `--finals`) un match final filmé ; répéter par match. URL différente : `"clé=URL\|DEBUT-FIN"` (voir 1.4) |
-| `--video-name` | nom du `.mp4` local (défaut : `<compet>_<year>_<sex>_pool<N>.mp4`) |
-| `--lives` | fichier lives à compléter (défaut : `data/input/SA_ACoruna_2026_F_lives.csv`) |
-| `--output` | chemin du dataset (défaut : `data/input/<compet>_<year>_<sex>_pool<N>.csv`) |
-| `--database` | base source (défaut : `data/input/Database_K1_SA.csv`) |
+| Option                                     | Rôle                                                                                                                 |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- |
+| `--competition`                          | ex.`SA_ACoruna` (obligatoire)                                                                                       |
+| `--type-compet`                          | `SA` ou `K1` ; facultatif si déductible de la base ou du nom                                                     |
+| `--year`                                 | ex.`2026` (obligatoire)                                                                                             |
+| `--sex`                                  | `F` (Female Kata) ou `M` (Male Kata)                                                                              |
+| `--pool N`                               | numéro de la pool (ordre d'apparition dans la base)                                                                  |
+| `--finals`                               | générer les phases finales au lieu d'une pool (voir 1.4)                                                            |
+| `--list`                                 | affiche les pools détectées sans rien écrire                                                                       |
+| `--start-athlete`                        | 1er athlète compté en T1 (saute les matchs non filmés au début)                                                   |
+| `--end-athlete`                          | dernier athlète compté (arrête la génération après)                                                             |
+| `--url`                                  | lien YouTube de la pool (déclenche l'ajout au lives)                                                                 |
+| `--t1` / `--t2` / `--t3` / `--pw1` | timecodes d'un tour, format`DEBUT-FIN` (ex. `15:28-1:00:45`)                                                      |
+| `--round "TOUR=DEBUT-FIN"`               | timecode générique répétable, notamment pour`Pool_1/2/3` en K1                                                  |
+| `--match "clé=DEBUT-FIN"`               | (avec`--finals`) un match final filmé ; répéter par match. URL différente : `"clé=URL\|DEBUT-FIN"` (voir 1.4) |
+| `--video-name`                           | nom du`.mp4` local (défaut : `<compet>_<year>_<sex>_pool<N>.mp4`)                                                |
+| `--lives`                                | fichier lives à compléter (défaut :`data/input/SA_ACoruna_2026_F_lives.csv`)                                     |
+| `--output`                               | chemin du dataset (défaut :`data/input/<compet>_<year>_<sex>_pool<N>.csv`)                                         |
+| `--database`                             | base source (défaut :`data/input/Database_K1_SA.csv`)                                                              |
 
 > **Sans `--url`**, seul le dataset des matchs est généré (le lives n'est pas modifié) — pratique si tu veux ajouter les timecodes plus tard.
 > **Comment ça marche** : le script choisit le profil depuis `Type_Compet`,
@@ -176,6 +176,7 @@ Clés disponibles : `quart_1`…`quart_4`, `demi_1`/`demi_2`, `final_1`, `bronze
 ```
 
 Ça produit :
+
 - `data/input/SA_ACoruna_2026_F_finals.csv` (uniquement les matchs listés)
 - une ligne `lives` par match : `sa_acoruna_2026_f_final_quart_1`, `..._final_demi_1`, `..._final_rp1_1`, etc.
 
@@ -333,12 +334,12 @@ kata-pipeline gnn viz-motion-all --competition-type K1 --subdir pool_1 --overwri
 
 ## 4. Récap rapide
 
-| Je veux… | Fichier / Commande |
-|---|---|
-| **Ajouter une pool** (dataset + lives, lien vidéo + timecodes) | `python scripts\build_pool_dataset.py --competition ... --year ... --sex F --pool N --url ... --t1 ... --t2 ... --t3 ... --pw1 ...` |
-| **Lister les matchs de finales** (clés + noms) | `python scripts\build_pool_dataset.py --competition ... --year ... --sex F --finals --list` |
-| **Ajouter les phases finales** (par match, multi-tatami) | `python scripts\build_pool_dataset.py --competition ... --year ... --sex F --finals --url ... --match "quart_1=DEBUT-FIN" --match "demi_1=..." ...` |
-| Voir les pools disponibles | même script avec `--list` |
-| Sauter des matchs non filmés | ajouter `--start-athlete <Nom>` |
-| **Générer les clips** | `kata-pipeline run-pipeline <id_live> --dataset ... --lives ...` |
-| **Extraire poses / entraîner / prédire** | `kata-pipeline gnn extract-poses` / `train-outcome` / `predict-match` |
+| Je veux…                                                             | Fichier / Commande                                                                                                                                    |
+| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Ajouter une pool** (dataset + lives, lien vidéo + timecodes) | `python scripts\build_pool_dataset.py --competition ... --year ... --sex F --pool N --url ... --t1 ... --t2 ... --t3 ... --pw1 ...`                 |
+| **Lister les matchs de finales** (clés + noms)                 | `python scripts\build_pool_dataset.py --competition ... --year ... --sex F --finals --list`                                                         |
+| **Ajouter les phases finales** (par match, multi-tatami)        | `python scripts\build_pool_dataset.py --competition ... --year ... --sex F --finals --url ... --match "quart_1=DEBUT-FIN" --match "demi_1=..." ...` |
+| Voir les pools disponibles                                            | même script avec`--list`                                                                                                                           |
+| Sauter des matchs non filmés                                         | ajouter`--start-athlete <Nom>`                                                                                                                      |
+| **Générer les clips**                                         | `kata-pipeline run-pipeline <id_live> --dataset ... --lives ...`                                                                                    |
+| **Extraire poses / entraîner / prédire**                      | `kata-pipeline gnn extract-poses` / `train-outcome` / `predict-match`                                                                           |

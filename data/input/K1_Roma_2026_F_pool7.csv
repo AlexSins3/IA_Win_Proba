@@ -1,0 +1,7 @@
+competition,category,round,match_order,athlete_red,athlete_blue,kata_red,kata_blue,style_red,style_blue,flag_result_red,flag_result_blue,winner,decision_type,section,competition_type
+K1_Roma,Female Kata,Pool_1,1,Zapata_Machado_Valentina,Roversi_Elena,Papuren,Papuren,ShitoRyu,ShitoRyu,2,5,Roversi_Elena,flag,pool_7_pool_1,K1
+K1_Roma,Female Kata,Pool_1,2,Lehner_Tamara,Cruz_Ana,Papuren,Anan,ShitoRyu,ShitoRyu,1,6,Cruz_Ana,flag,pool_7_pool_1,K1
+K1_Roma,Female Kata,Pool_2,1,Roversi_Elena,Lehner_Tamara,Suparinpei,Chibana_No_Kushanku,ShitoRyu,ShitoRyu,7,0,Roversi_Elena,flag,pool_7_pool_2,K1
+K1_Roma,Female Kata,Pool_2,2,Zapata_Machado_Valentina,Cruz_Ana,Chatanyara_Kushanku,Anan_Dai,ShitoRyu,ShitoRyu,0,7,Cruz_Ana,flag,pool_7_pool_2,K1
+K1_Roma,Female Kata,Pool_3,1,Zapata_Machado_Valentina,Lehner_Tamara,Anan_Dai,Chatanyara_Kushanku,ShitoRyu,ShitoRyu,6,1,Zapata_Machado_Valentina,flag,pool_7_pool_3,K1
+K1_Roma,Female Kata,Pool_3,2,Roversi_Elena,Cruz_Ana,Kishimoto_No_Kushanku,Papuren,ShitoRyu,ShitoRyu,4,3,Roversi_Elena,flag,pool_7_pool_3,K1

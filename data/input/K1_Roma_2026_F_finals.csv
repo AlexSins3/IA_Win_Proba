@@ -1,0 +1,7 @@
+competition,category,round,match_order,athlete_red,athlete_blue,kata_red,kata_blue,style_red,style_blue,flag_result_red,flag_result_blue,winner,decision_type,section,competition_type
+K1_Roma,Female Kata,R1,1,Garcia_Lozano_Paola,Donofrio_Terryana,Chatanyara_Kushanku,Suparinpei,ShitoRyu,ShitoRyu,6,1,Garcia_Lozano_Paola,flag,final_r1_1,K1
+K1_Roma,Female Kata,R1,2,Shimizu_Natsuki,Ono_Maho,Suparinpei,Chibana_No_Kushanku,ShitoRyu,ShitoRyu,3,4,Ono_Maho,flag,final_r1_2,K1
+K1_Roma,Female Kata,R1,3,Nakaji_Hisami,Mishima_Kiri,Chibana_No_Kushanku,Chatanyara_Kushanku,ShitoRyu,ShitoRyu,1,6,Mishima_Kiri,flag,final_r1_3,K1
+K1_Roma,Female Kata,R1,4,Roversi_Elena,Lau_Mo_Sheung_Grace,Chatanyara_Kushanku,Chibana_No_Kushanku,ShitoRyu,ShitoRyu,0,7,Lau_Mo_Sheung_Grace,flag,final_r1_4,K1
+K1_Roma,Female Kata,R2,1,Garcia_Lozano_Paola,Ono_Maho,Suparinpei,Chatanyara_Kushanku,ShitoRyu,ShitoRyu,2,5,Ono_Maho,flag,final_r2_1,K1
+K1_Roma,Female Kata,R2,2,Mishima_Kiri,Lau_Mo_Sheung_Grace,Suparinpei,Papuren,ShitoRyu,ShitoRyu,3,4,Lau_Mo_Sheung_Grace,flag,final_r2_2,K1
