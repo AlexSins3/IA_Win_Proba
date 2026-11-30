@@ -1,0 +1,16 @@
+competition,category,round,match_order,athlete_red,athlete_blue,kata_red,kata_blue,style_red,style_blue,flag_result_red,flag_result_blue,winner,decision_type,section,competition_type
+SA_Salzbourg,Female Kata,T1,1,Botis_Maria_Giulia,Wahjudi_Soraya,Sansai,Anan_Dai,Shotokan,ShitoRyu,0,5,Wahjudi_Soraya,flag,pool_3_t1,SA
+SA_Salzbourg,Female Kata,T1,2,Roadley_Battin_Evie,Lehner_Tamara,Gojushiho_Sho,Suparinpei,Shotokan,ShitoRyu,0,5,Lehner_Tamara,flag,pool_3_t1,SA
+SA_Salzbourg,Female Kata,T1,3,Santos_Rita,Ritz_Lila,Papuren,Papuren,ShitoRyu,ShitoRyu,1,4,Ritz_Lila,flag,pool_3_t1,SA
+SA_Salzbourg,Female Kata,T1,4,De_Gregorio_Gabriella,Libik_Tamara,Kururunfa,Papuren,ShitoRyu,ShitoRyu,1,4,Libik_Tamara,flag,pool_3_t1,SA
+SA_Salzbourg,Female Kata,T1,5,Hori_Ria,Celik_Turkan_Feyza,Nipaipo,Gojushiho_Sho,ShitoRyu,Shotokan,5,0,Hori_Ria,flag,pool_3_t1,SA
+SA_Salzbourg,Female Kata,T1,6,Zervou_Eleni,Hung_Chih_Hsuan,Anan_Dai,Anan,ShitoRyu,ShitoRyu,3,2,Zervou_Eleni,flag,pool_3_t1,SA
+SA_Salzbourg,Female Kata,T1,7,Vincent_Kethleen,Sabova_Dominika,Papuren,Suparinpei,ShitoRyu,ShitoRyu,5,0,Vincent_Kethleen,flag,pool_3_t1,SA
+SA_Salzbourg,Female Kata,T1,8,Natalini_Giulia_Ginevra,Vlai_Jessica,Ohan_Dai,Anan_Dai,ShitoRyu,ShitoRyu,0,5,Vlai_Jessica,flag,pool_3_t1,SA
+SA_Salzbourg,Female Kata,T2,1,Wahjudi_Soraya,Lehner_Tamara,Chibana_No_Kushanku,Papuren,ShitoRyu,ShitoRyu,1,4,Lehner_Tamara,flag,pool_3_t2,SA
+SA_Salzbourg,Female Kata,T2,2,Ritz_Lila,Libik_Tamara,Chibana_No_Kushanku,Suparinpei,ShitoRyu,ShitoRyu,1,4,Libik_Tamara,flag,pool_3_t2,SA
+SA_Salzbourg,Female Kata,T2,3,Hori_Ria,Zervou_Eleni,Suparinpei,Chibana_No_Kushanku,ShitoRyu,ShitoRyu,5,0,Hori_Ria,flag,pool_3_t2,SA
+SA_Salzbourg,Female Kata,T2,4,Vincent_Kethleen,Vlai_Jessica,Suparinpei,Chibana_No_Kushanku,ShitoRyu,ShitoRyu,1,4,Vlai_Jessica,flag,pool_3_t2,SA
+SA_Salzbourg,Female Kata,T3,1,Lehner_Tamara,Libik_Tamara,Chatanyara_Kushanku,Anan_Dai,ShitoRyu,ShitoRyu,3,2,Lehner_Tamara,flag,pool_3_t3,SA
+SA_Salzbourg,Female Kata,T3,2,Hori_Ria,Vlai_Jessica,Papuren,Papuren,ShitoRyu,ShitoRyu,3,2,Hori_Ria,flag,pool_3_t3,SA
+SA_Salzbourg,Female Kata,PW1,1,Lehner_Tamara,Hori_Ria,Chibana_No_Kushanku,Chibana_No_Kushanku,ShitoRyu,ShitoRyu,1,4,Hori_Ria,flag,pool_3_pw1,SA

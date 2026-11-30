@@ -1,0 +1,5 @@
+id_live,url,local_path,competition,category,section,useful_start,useful_end,analysis_quality,clip_quality,status,competition_type
+sa_salzbourg_2026_f_pool3_t1,https://www.youtube.com/watch?v=Zei55v7Anv8&list=PLVfeT3lbrBEw&index=3&t=5998s,data/input/sa_salzbourg_2026_f_pool3.mp4,SA_Salzbourg,Female Kata,pool_3_t1,456,4313,low,high,pending,SA
+sa_salzbourg_2026_f_pool3_t2,https://www.youtube.com/watch?v=Zei55v7Anv8&list=PLVfeT3lbrBEw&index=3&t=5998s,data/input/sa_salzbourg_2026_f_pool3.mp4,SA_Salzbourg,Female Kata,pool_3_t2,4422,6367,low,high,pending,SA
+sa_salzbourg_2026_f_pool3_t3,https://www.youtube.com/watch?v=Zei55v7Anv8&list=PLVfeT3lbrBEw&index=3&t=5998s,data/input/sa_salzbourg_2026_f_pool3.mp4,SA_Salzbourg,Female Kata,pool_3_t3,6442,7387,low,high,pending,SA
+sa_salzbourg_2026_f_pool3_pw1,https://www.youtube.com/watch?v=Zei55v7Anv8&list=PLVfeT3lbrBEw&index=3&t=5998s,data/input/sa_salzbourg_2026_f_pool3.mp4,SA_Salzbourg,Female Kata,pool_3_pw1,8502,8896,low,high,pending,SA

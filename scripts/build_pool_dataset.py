@@ -158,14 +158,17 @@ def load_rows(
         reader = csv.DictReader(fh, delimiter=";")
         rows = []
         for row in reader:
-            row_type = normalize_competition_type(
-                row.get("Type_Compet"), competition=row.get("Competition")
-            )
-            if (row.get("Competition", "").strip() == competition
+            # Filtrer avant de normaliser : la base contient aussi des circuits
+            # non gérés (EKF, AKF...) qui ne doivent pas bloquer SA/K1.
+            if not (row.get("Competition", "").strip() == competition
                     and str(row.get("Year", "")).strip().split(".")[0] == year
-                    and row.get("Sexe", "").strip().upper() in accepted_sex
-                    and (competition_type is None or row_type == competition_type)):
-                rows.append(row)
+                    and row.get("Sexe", "").strip().upper() in accepted_sex):
+                continue
+            if competition_type is not None and normalize_competition_type(
+                row.get("Type_Compet"), competition=row.get("Competition")
+            ) != competition_type:
+                continue
+            rows.append(row)
     return rows
 
 
